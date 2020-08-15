@@ -1,3 +1,3 @@
 Welcome to the pdfview-android wiki!
 
-[[How is is working]]
+See [the wiki of the main repository](https://github.com/Dmitry-Borodin/pdfview-android/wiki).
